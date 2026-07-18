@@ -102,6 +102,5 @@ Click the login button, authorize with Spotify, and you'll be redirected back in
 - `.env` files are gitignored — never commit real credentials. Use `.env.example` as a template.
 - If `npm install` fails on a modern Node version due to peer-dependency conflicts, try `npm install --legacy-peer-deps`.
 
-## License
 
-Add a license of your choice (e.g. MIT) if you plan to make this repository public.
+
